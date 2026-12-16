@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bf9d61783995aa4c8d39e344d3a3ec1, type: 3}
+  m_Name: Rifle
+  m_EditorClassIdentifier: 
+  weaponsName: Rifle
+  weaponVisuals: {fileID: 4694215770901900577, guid: 7d89552830b5bf4428abc8b43e207f70,
+    type: 3}
+  weaponCooldown: 0.1
+  bulletPrefab: {fileID: 4333892404733746428, guid: 217ad633a136bf542b1c5d929ee4872f,
+    type: 3}
+  hasInfiniteAmmo: 0
+  ammo: 200
